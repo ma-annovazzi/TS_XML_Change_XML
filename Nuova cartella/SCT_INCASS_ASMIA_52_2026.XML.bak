@@ -1,0 +1,886 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CBIPaymentRequest xmlns="urn:CBI:xsd:CBIPaymentRequest.00.04.00" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:CBI:xsd:CBIPaymentRequest.00.04.00 CBIPaymentRequest.00.04.00.xsd">
+	<GrpHdr>
+		<MsgId>301</MsgId>
+		<CreDtTm>2026-04-02T09:27:36.3636</CreDtTm>
+		<NbOfTxs>29</NbOfTxs>
+		<CtrlSum>92152.01</CtrlSum>
+		<InitgPty>
+			<Id>
+				<OrgId>
+					<Othr>
+						<Id>0450270F</Id>
+						<Issr>CBI</Issr>
+					</Othr>
+				</OrgId>
+			</Id>
+		</InitgPty>
+	</GrpHdr>
+	<PmtInf>
+		<PmtInfId>301</PmtInfId>
+		<PmtMtd>TRF</PmtMtd>
+		<PmtTpInf>
+			<SvcLvl>
+				<Cd>SEPA</Cd>
+			</SvcLvl>
+		</PmtTpInf>
+		<ReqdExctnDt>2026-04-02</ReqdExctnDt>
+		<Dbtr>
+			<Nm>NUOVO TESTO PREDEFINITO</Nm>
+		</Dbtr>
+		<DbtrAcct>
+			<Id>
+				<IBAN>IT37R0569656070000013795X69</IBAN>
+			</Id>
+		</DbtrAcct>
+		<DbtrAgt>
+			<FinInstnId>
+				<ClrSysMmbId>
+					<MmbId>05696</MmbId>
+				</ClrSysMmbId>
+			</FinInstnId>
+		</DbtrAgt>
+		<ChrgBr>SLEV</ChrgBr>
+		<CdtTrfTxInf>
+			<PmtId>
+				<InstrId>1</InstrId>
+				<EndToEndId>3011</EndToEndId>
+			</PmtId>
+			<PmtTpInf>
+				<CtgyPurp>
+					<Cd>SUPP</Cd>
+				</CtgyPurp>
+			</PmtTpInf>
+			<Amt>
+				<InstdAmt Ccy="EUR">2642.63</InstdAmt>
+			</Amt>
+			<Cdtr>
+				<Nm>UBEZIO Ferramenta S.r.L.</Nm>
+				<PstlAdr>
+					<TwnNm>GARLASCO</TwnNm>
+					<AdrLine>PIAZZA REPUBBLICA, 21</AdrLine>
+				</PstlAdr>
+			</Cdtr>
+			<CdtrAcct>
+				<Id>
+					<IBAN>IT03N0538756012000047632719</IBAN>
+				</Id>
+			</CdtrAcct>
+			<RmtInf>
+				<Ustrd>ASMIA DOC. S00004 DEL 31/01/2026 CIG:B6F79670DC</Ustrd>
+			</RmtInf>
+		</CdtTrfTxInf>
+		<CdtTrfTxInf>
+			<PmtId>
+				<InstrId>2</InstrId>
+				<EndToEndId>3012</EndToEndId>
+			</PmtId>
+			<PmtTpInf>
+				<CtgyPurp>
+					<Cd>SUPP</Cd>
+				</CtgyPurp>
+			</PmtTpInf>
+			<Amt>
+				<InstdAmt Ccy="EUR">520.83</InstdAmt>
+			</Amt>
+			<Cdtr>
+				<Nm>FIREWALL S.r.L. - Information Technology</Nm>
+				<PstlAdr>
+					<TwnNm>VIGEVANO</TwnNm>
+					<AdrLine>VIA MONTE SAN GABRIELE, 1</AdrLine>
+				</PstlAdr>
+			</Cdtr>
+			<CdtrAcct>
+				<Id>
+					<IBAN>IT75E0103023001000001199867</IBAN>
+				</Id>
+			</CdtrAcct>
+			<RmtInf>
+				<Ustrd>ASMIA DOC. 84 DEL 31/01/2026 CIG:A044F247F8</Ustrd>
+			</RmtInf>
+		</CdtTrfTxInf>
+		<CdtTrfTxInf>
+			<PmtId>
+				<InstrId>3</InstrId>
+				<EndToEndId>3013</EndToEndId>
+			</PmtId>
+			<PmtTpInf>
+				<CtgyPurp>
+					<Cd>SUPP</Cd>
+				</CtgyPurp>
+			</PmtTpInf>
+			<Amt>
+				<InstdAmt Ccy="EUR">4240</InstdAmt>
+			</Amt>
+			<Cdtr>
+				<Nm>RAGAZZINI SRL</Nm>
+				<PstlAdr>
+					<TwnNm>FAENZA</TwnNm>
+					<AdrLine>VIA A.VOLTA n.8</AdrLine>
+				</PstlAdr>
+			</Cdtr>
+			<CdtrAcct>
+				<Id>
+					<IBAN>IT22H0627023700CC0300002003</IBAN>
+				</Id>
+			</CdtrAcct>
+			<RmtInf>
+				<Ustrd>ASMIA DOC. 36/F1 DEL 30/01/2026 CIG:B545E9CE21</Ustrd>
+			</RmtInf>
+		</CdtTrfTxInf>
+		<CdtTrfTxInf>
+			<PmtId>
+				<InstrId>4</InstrId>
+				<EndToEndId>3014</EndToEndId>
+			</PmtId>
+			<PmtTpInf>
+				<CtgyPurp>
+					<Cd>SUPP</Cd>
+				</CtgyPurp>
+			</PmtTpInf>
+			<Amt>
+				<InstdAmt Ccy="EUR">218.4</InstdAmt>
+			</Amt>
+			<Cdtr>
+				<Nm>HACH LANGE S.r.L.</Nm>
+				<PstlAdr>
+					<TwnNm>LAINATE</TwnNm>
+					<AdrLine>VIA ROSSINI, 1/A</AdrLine>
+				</PstlAdr>
+			</Cdtr>
+			<CdtrAcct>
+				<Id>
+					<IBAN>IT49Q0310401619000000001421</IBAN>
+				</Id>
+			</CdtrAcct>
+			<RmtInf>
+				<Ustrd>ASMIA DOC. F052600293 DEL 14/01/2026 CIG:B89E985AF5</Ustrd>
+			</RmtInf>
+		</CdtTrfTxInf>
+		<CdtTrfTxInf>
+			<PmtId>
+				<InstrId>5</InstrId>
+				<EndToEndId>3015</EndToEndId>
+			</PmtId>
+			<PmtTpInf>
+				<CtgyPurp>
+					<Cd>SUPP</Cd>
+				</CtgyPurp>
+			</PmtTpInf>
+			<Amt>
+				<InstdAmt Ccy="EUR">1050</InstdAmt>
+			</Amt>
+			<Cdtr>
+				<Nm>ISWEB S.P.A.</Nm>
+				<PstlAdr>
+					<TwnNm>SCURCOLA MARSICANA</TwnNm>
+					<AdrLine>VIA TIBURTINA VALERIA KM. 112,500</AdrLine>
+				</PstlAdr>
+			</Cdtr>
+			<CdtrAcct>
+				<Id>
+					<IBAN>IT11E0103040443000063509384</IBAN>
+				</Id>
+			</CdtrAcct>
+			<RmtInf>
+				<Ustrd>ASMIA DOC. 14 DEL 07/01/2026 CIG:B5F76514A3</Ustrd>
+			</RmtInf>
+		</CdtTrfTxInf>
+		<CdtTrfTxInf>
+			<PmtId>
+				<InstrId>6</InstrId>
+				<EndToEndId>3016</EndToEndId>
+			</PmtId>
+			<PmtTpInf>
+				<CtgyPurp>
+					<Cd>SUPP</Cd>
+				</CtgyPurp>
+			</PmtTpInf>
+			<Amt>
+				<InstdAmt Ccy="EUR">1630</InstdAmt>
+			</Amt>
+			<Cdtr>
+				<Nm>FORTI SOLLEVAMENTI S.A.S.</Nm>
+				<PstlAdr>
+					<TwnNm>Busto Arsizio</TwnNm>
+					<AdrLine>Via Montello n.1</AdrLine>
+				</PstlAdr>
+			</Cdtr>
+			<CdtrAcct>
+				<Id>
+					<IBAN>IT45I0344050120000000175600</IBAN>
+				</Id>
+			</CdtrAcct>
+			<RmtInf>
+				<Ustrd>ASMIA DOC. 43 DEL 29/01/2026 CIG:B085B7F310</Ustrd>
+			</RmtInf>
+		</CdtTrfTxInf>
+		<CdtTrfTxInf>
+			<PmtId>
+				<InstrId>7</InstrId>
+				<EndToEndId>3017</EndToEndId>
+			</PmtId>
+			<PmtTpInf>
+				<CtgyPurp>
+					<Cd>SUPP</Cd>
+				</CtgyPurp>
+			</PmtTpInf>
+			<Amt>
+				<InstdAmt Ccy="EUR">1321.35</InstdAmt>
+			</Amt>
+			<Cdtr>
+				<Nm>F.B.L. di GLORIA LANZAROTTI &amp; C. S.a.S.</Nm>
+				<PstlAdr>
+					<TwnNm>MORTARA</TwnNm>
+					<AdrLine>Via Mattei, 1</AdrLine>
+				</PstlAdr>
+			</Cdtr>
+			<CdtrAcct>
+				<Id>
+					<IBAN>IT27Y0569623000000002844X50</IBAN>
+				</Id>
+			</CdtrAcct>
+			<RmtInf>
+				<Ustrd>ASMIA DOC. 7 DEL 26/01/2026 CIG:Z283521ACD</Ustrd>
+			</RmtInf>
+		</CdtTrfTxInf>
+		<CdtTrfTxInf>
+			<PmtId>
+				<InstrId>8</InstrId>
+				<EndToEndId>3018</EndToEndId>
+			</PmtId>
+			<PmtTpInf>
+				<CtgyPurp>
+					<Cd>SUPP</Cd>
+				</CtgyPurp>
+			</PmtTpInf>
+			<Amt>
+				<InstdAmt Ccy="EUR">1155.86</InstdAmt>
+			</Amt>
+			<Cdtr>
+				<Nm>SOL S.p.A.</Nm>
+				<PstlAdr>
+					<TwnNm>MONZA</TwnNm>
+					<AdrLine>Via Borgazzi n. 27</AdrLine>
+				</PstlAdr>
+			</Cdtr>
+			<CdtrAcct>
+				<Id>
+					<IBAN>IT75G0303220400010000000793</IBAN>
+				</Id>
+			</CdtrAcct>
+			<RmtInf>
+				<Ustrd>ASMIA DOC. 1026304607 DEL 31/01/2026 CIG:A03CE80F9D</Ustrd>
+			</RmtInf>
+		</CdtTrfTxInf>
+		<CdtTrfTxInf>
+			<PmtId>
+				<InstrId>9</InstrId>
+				<EndToEndId>3019</EndToEndId>
+			</PmtId>
+			<PmtTpInf>
+				<CtgyPurp>
+					<Cd>SUPP</Cd>
+				</CtgyPurp>
+			</PmtTpInf>
+			<Amt>
+				<InstdAmt Ccy="EUR">2190.43</InstdAmt>
+			</Amt>
+			<Cdtr>
+				<Nm>BASECO S.r.L.</Nm>
+				<PstlAdr>
+					<TwnNm>VILLANOVA DALBENGA</TwnNm>
+					<AdrLine>Via Roma n.139</AdrLine>
+				</PstlAdr>
+			</Cdtr>
+			<CdtrAcct>
+				<Id>
+					<IBAN>IT32L0306949250100000060886</IBAN>
+				</Id>
+			</CdtrAcct>
+			<RmtInf>
+				<Ustrd>ASMIA DOC. 2/9 DEL 31/01/2026 CIG:B5749193AD</Ustrd>
+			</RmtInf>
+		</CdtTrfTxInf>
+		<CdtTrfTxInf>
+			<PmtId>
+				<InstrId>10</InstrId>
+				<EndToEndId>30110</EndToEndId>
+			</PmtId>
+			<PmtTpInf>
+				<CtgyPurp>
+					<Cd>SUPP</Cd>
+				</CtgyPurp>
+			</PmtTpInf>
+			<Amt>
+				<InstdAmt Ccy="EUR">13447.66</InstdAmt>
+			</Amt>
+			<Cdtr>
+				<Nm>AGRORISORSE S.r.L.</Nm>
+				<PstlAdr>
+					<TwnNm>BERGAMO</TwnNm>
+					<AdrLine>Via Pradello, 7/G</AdrLine>
+				</PstlAdr>
+			</Cdtr>
+			<CdtrAcct>
+				<Id>
+					<IBAN>IT20N0200805364000105205885</IBAN>
+				</Id>
+			</CdtrAcct>
+			<RmtInf>
+				<Ustrd>ASMIA DOC. SP-0000003/26 DEL 31/01/2026 CIG:B175C31439</Ustrd>
+			</RmtInf>
+		</CdtTrfTxInf>
+		<CdtTrfTxInf>
+			<PmtId>
+				<InstrId>11</InstrId>
+				<EndToEndId>30111</EndToEndId>
+			</PmtId>
+			<PmtTpInf>
+				<CtgyPurp>
+					<Cd>SUPP</Cd>
+				</CtgyPurp>
+			</PmtTpInf>
+			<Amt>
+				<InstdAmt Ccy="EUR">670</InstdAmt>
+			</Amt>
+			<Cdtr>
+				<Nm>E-VAI S.r.L.</Nm>
+				<PstlAdr>
+					<TwnNm>MILANO</TwnNm>
+					<AdrLine>Piazzale Cadorna n. 14</AdrLine>
+				</PstlAdr>
+			</Cdtr>
+			<CdtrAcct>
+				<Id>
+					<IBAN>IT67F0306903390100000002126</IBAN>
+				</Id>
+			</CdtrAcct>
+			<RmtInf>
+				<Ustrd>ASMIA DOC. 0011000678 DEL 20/01/2026 CIG:Z4238B107A</Ustrd>
+			</RmtInf>
+		</CdtTrfTxInf>
+		<CdtTrfTxInf>
+			<PmtId>
+				<InstrId>12</InstrId>
+				<EndToEndId>30112</EndToEndId>
+			</PmtId>
+			<PmtTpInf>
+				<CtgyPurp>
+					<Cd>SUPP</Cd>
+				</CtgyPurp>
+			</PmtTpInf>
+			<Amt>
+				<InstdAmt Ccy="EUR">2660</InstdAmt>
+			</Amt>
+			<Cdtr>
+				<Nm>AERZEN ITALIA S.r.l.</Nm>
+				<PstlAdr>
+					<TwnNm>BOLLATE</TwnNm>
+					<AdrLine>Via Raffaello Sanzio n.52</AdrLine>
+				</PstlAdr>
+			</Cdtr>
+			<CdtrAcct>
+				<Id>
+					<IBAN>IT80R0200805364000030089748</IBAN>
+				</Id>
+			</CdtrAcct>
+			<RmtInf>
+				<Ustrd>ASMIA DOC. 26-VD00031 DEL 14/01/2026 CIG:Z223A12AF6</Ustrd>
+			</RmtInf>
+		</CdtTrfTxInf>
+		<CdtTrfTxInf>
+			<PmtId>
+				<InstrId>13</InstrId>
+				<EndToEndId>30113</EndToEndId>
+			</PmtId>
+			<PmtTpInf>
+				<CtgyPurp>
+					<Cd>SUPP</Cd>
+				</CtgyPurp>
+			</PmtTpInf>
+			<Amt>
+				<InstdAmt Ccy="EUR">6285</InstdAmt>
+			</Amt>
+			<Cdtr>
+				<Nm>WHITE LAB S.R.L.</Nm>
+				<PstlAdr>
+					<TwnNm>MILANO</TwnNm>
+					<AdrLine>Via San Gregorio n.34</AdrLine>
+				</PstlAdr>
+			</Cdtr>
+			<CdtrAcct>
+				<Id>
+					<IBAN>IT76I0623020302000044416074</IBAN>
+				</Id>
+			</CdtrAcct>
+			<RmtInf>
+				<Ustrd>ASMIA DOC. 00P3-IT236/FEL DEL 31/01/2026 CIG:B0866BEAE1</Ustrd>
+			</RmtInf>
+		</CdtTrfTxInf>
+		<CdtTrfTxInf>
+			<PmtId>
+				<InstrId>14</InstrId>
+				<EndToEndId>30114</EndToEndId>
+			</PmtId>
+			<PmtTpInf>
+				<CtgyPurp>
+					<Cd>SUPP</Cd>
+				</CtgyPurp>
+			</PmtTpInf>
+			<Amt>
+				<InstdAmt Ccy="EUR">162.5</InstdAmt>
+			</Amt>
+			<Cdtr>
+				<Nm>COPYLINK S.r.L.</Nm>
+				<PstlAdr>
+					<TwnNm>CURA CARPIGNANO</TwnNm>
+					<AdrLine>VIA DEL COMMERCIO, 13/A</AdrLine>
+				</PstlAdr>
+			</Cdtr>
+			<CdtrAcct>
+				<Id>
+					<IBAN>IT90N0200811301000105463876</IBAN>
+				</Id>
+			</CdtrAcct>
+			<RmtInf>
+				<Ustrd>ASMIA DOC. 141/00 DEL 08/01/2026 CIG:B56E8BAC83</Ustrd>
+			</RmtInf>
+		</CdtTrfTxInf>
+		<CdtTrfTxInf>
+			<PmtId>
+				<InstrId>15</InstrId>
+				<EndToEndId>30115</EndToEndId>
+			</PmtId>
+			<PmtTpInf>
+				<CtgyPurp>
+					<Cd>SUPP</Cd>
+				</CtgyPurp>
+			</PmtTpInf>
+			<Amt>
+				<InstdAmt Ccy="EUR">8500.8</InstdAmt>
+			</Amt>
+			<Cdtr>
+				<Nm>VIBECO S.r.L. </Nm>
+				<PstlAdr>
+					<TwnNm>PADERNO DUGNANO</TwnNm>
+					<AdrLine>VIA ROMA, 75</AdrLine>
+				</PstlAdr>
+			</Cdtr>
+			<CdtrAcct>
+				<Id>
+					<IBAN>IT74D0100550520000000006300</IBAN>
+				</Id>
+			</CdtrAcct>
+			<RmtInf>
+				<Ustrd>ASMIA DOC. 000023 DEL 27/01/2026 CIG:B9E7793D7D</Ustrd>
+			</RmtInf>
+		</CdtTrfTxInf>
+		<CdtTrfTxInf>
+			<PmtId>
+				<InstrId>16</InstrId>
+				<EndToEndId>30116</EndToEndId>
+			</PmtId>
+			<PmtTpInf>
+				<CtgyPurp>
+					<Cd>SUPP</Cd>
+				</CtgyPurp>
+			</PmtTpInf>
+			<Amt>
+				<InstdAmt Ccy="EUR">127</InstdAmt>
+			</Amt>
+			<Cdtr>
+				<Nm>MEDICAL WORK CENTER S.r.l.</Nm>
+				<PstlAdr>
+					<TwnNm>VIGEVANO</TwnNm>
+					<AdrLine>via Manara Negrone n. 31</AdrLine>
+				</PstlAdr>
+			</Cdtr>
+			<CdtrAcct>
+				<Id>
+					<IBAN>IT40H0844023000000000271417</IBAN>
+				</Id>
+			</CdtrAcct>
+			<RmtInf>
+				<Ustrd>ASMIA DOC. 264 DEL 31/01/2026 CIG:B63F29DF64</Ustrd>
+			</RmtInf>
+		</CdtTrfTxInf>
+		<CdtTrfTxInf>
+			<PmtId>
+				<InstrId>17</InstrId>
+				<EndToEndId>30117</EndToEndId>
+			</PmtId>
+			<PmtTpInf>
+				<CtgyPurp>
+					<Cd>SUPP</Cd>
+				</CtgyPurp>
+			</PmtTpInf>
+			<Amt>
+				<InstdAmt Ccy="EUR">155</InstdAmt>
+			</Amt>
+			<Cdtr>
+				<Nm>CROTTI ANTINCENDIO S.R.L.</Nm>
+				<PstlAdr>
+					<TwnNm>TREVIOLO</TwnNm>
+					<AdrLine>Viale Europa n.2X</AdrLine>
+				</PstlAdr>
+			</Cdtr>
+			<CdtrAcct>
+				<Id>
+					<IBAN>IT92U0310411101000000025900</IBAN>
+				</Id>
+			</CdtrAcct>
+			<RmtInf>
+				<Ustrd>ASMIA DOC. 11/EP DEL 31/01/2026 CIG:B6EBE4EAFE</Ustrd>
+			</RmtInf>
+		</CdtTrfTxInf>
+		<CdtTrfTxInf>
+			<PmtId>
+				<InstrId>18</InstrId>
+				<EndToEndId>30118</EndToEndId>
+			</PmtId>
+			<PmtTpInf>
+				<CtgyPurp>
+					<Cd>SUPP</Cd>
+				</CtgyPurp>
+			</PmtTpInf>
+			<Amt>
+				<InstdAmt Ccy="EUR">850</InstdAmt>
+			</Amt>
+			<Cdtr>
+				<Nm>PIAZZALUNGA S.r.l.</Nm>
+				<PstlAdr>
+					<TwnNm>SORISOLE</TwnNm>
+					<AdrLine>via N. Calipari n. 5</AdrLine>
+				</PstlAdr>
+			</Cdtr>
+			<CdtrAcct>
+				<Id>
+					<IBAN>IT72J0303211100010001139534</IBAN>
+				</Id>
+			</CdtrAcct>
+			<RmtInf>
+				<Ustrd>ASMIA DOC. 261200223 DEL 25/02/2026 CIG:B7B5F27F8A</Ustrd>
+			</RmtInf>
+		</CdtTrfTxInf>
+		<CdtTrfTxInf>
+			<PmtId>
+				<InstrId>19</InstrId>
+				<EndToEndId>30119</EndToEndId>
+			</PmtId>
+			<PmtTpInf>
+				<CtgyPurp>
+					<Cd>SUPP</Cd>
+				</CtgyPurp>
+			</PmtTpInf>
+			<Amt>
+				<InstdAmt Ccy="EUR">20</InstdAmt>
+			</Amt>
+			<Cdtr>
+				<Nm>LUXURY CAR WASH DI NICOLOSI CLAUDIO</Nm>
+				<PstlAdr>
+					<TwnNm>MORTARA</TwnNm>
+					<AdrLine>Strada Pavese n.10</AdrLine>
+				</PstlAdr>
+			</Cdtr>
+			<CdtrAcct>
+				<Id>
+					<IBAN>IT98T0306933861100000014536</IBAN>
+				</Id>
+			</CdtrAcct>
+			<RmtInf>
+				<Ustrd>ASMIA DOC. 41 DEL 31/01/2026 CIG:B7D11B6B79</Ustrd>
+			</RmtInf>
+		</CdtTrfTxInf>
+		<CdtTrfTxInf>
+			<PmtId>
+				<InstrId>20</InstrId>
+				<EndToEndId>30120</EndToEndId>
+			</PmtId>
+			<PmtTpInf>
+				<CtgyPurp>
+					<Cd>SUPP</Cd>
+				</CtgyPurp>
+			</PmtTpInf>
+			<Amt>
+				<InstdAmt Ccy="EUR">180</InstdAmt>
+			</Amt>
+			<Cdtr>
+				<Nm>2B SCAFFALATURE S.R.L.</Nm>
+				<PstlAdr>
+					<TwnNm>BAREGGIO</TwnNm>
+					<AdrLine>Via S.Pietro n.8/A</AdrLine>
+				</PstlAdr>
+			</Cdtr>
+			<CdtrAcct>
+				<Id>
+					<IBAN>IT04S0103033070000001205722</IBAN>
+				</Id>
+			</CdtrAcct>
+			<RmtInf>
+				<Ustrd>ASMIA DOC. 3 DEL 31/01/2026 CIG:B846381903</Ustrd>
+			</RmtInf>
+		</CdtTrfTxInf>
+		<CdtTrfTxInf>
+			<PmtId>
+				<InstrId>21</InstrId>
+				<EndToEndId>30121</EndToEndId>
+			</PmtId>
+			<PmtTpInf>
+				<CtgyPurp>
+					<Cd>SUPP</Cd>
+				</CtgyPurp>
+			</PmtTpInf>
+			<Amt>
+				<InstdAmt Ccy="EUR">4258.76</InstdAmt>
+			</Amt>
+			<Cdtr>
+				<Nm>ABONECO S.r.L. - Bonifiche Ecologiche Ambientali</Nm>
+				<PstlAdr>
+					<TwnNm>PARONA</TwnNm>
+					<AdrLine>STRADA PROVINCIALE 494 KM. 35</AdrLine>
+				</PstlAdr>
+			</Cdtr>
+			<CdtrAcct>
+				<Id>
+					<IBAN>IT50Z0623056070000030996059</IBAN>
+				</Id>
+			</CdtrAcct>
+			<RmtInf>
+				<Ustrd>ASMIA DOC RAG 000045-000052-CIG:8912508245</Ustrd>
+			</RmtInf>
+		</CdtTrfTxInf>
+		<CdtTrfTxInf>
+			<PmtId>
+				<InstrId>22</InstrId>
+				<EndToEndId>30122</EndToEndId>
+			</PmtId>
+			<PmtTpInf>
+				<CtgyPurp>
+					<Cd>SUPP</Cd>
+				</CtgyPurp>
+			</PmtTpInf>
+			<Amt>
+				<InstdAmt Ccy="EUR">518.18</InstdAmt>
+			</Amt>
+			<Cdtr>
+				<Nm>ALBERGO DELLA TORRE di ROSSI LORENZO</Nm>
+				<PstlAdr>
+					<TwnNm>MORTARA</TwnNm>
+					<AdrLine>VIA CANTU 13 - UBICAZIONE CONTRADA DELLA TORRE, 7</AdrLine>
+				</PstlAdr>
+			</Cdtr>
+			<CdtrAcct>
+				<Id>
+					<IBAN>IT89X0200856070000010125176</IBAN>
+				</Id>
+			</CdtrAcct>
+			<RmtInf>
+				<Ustrd>ASMIA DOC RAG 96-57-58-1000-CIG:BAED717039</Ustrd>
+			</RmtInf>
+		</CdtTrfTxInf>
+		<CdtTrfTxInf>
+			<PmtId>
+				<InstrId>23</InstrId>
+				<EndToEndId>30123</EndToEndId>
+			</PmtId>
+			<PmtTpInf>
+				<CtgyPurp>
+					<Cd>SUPP</Cd>
+				</CtgyPurp>
+			</PmtTpInf>
+			<Amt>
+				<InstdAmt Ccy="EUR">4111.77</InstdAmt>
+			</Amt>
+			<Cdtr>
+				<Nm>ZUCCHETTI AMBIENTE S.r.L. </Nm>
+				<PstlAdr>
+					<TwnNm>MARIGLIANO</TwnNm>
+					<AdrLine>C.SO UMBERTO I° 593</AdrLine>
+				</PstlAdr>
+			</Cdtr>
+			<CdtrAcct>
+				<Id>
+					<IBAN>IT39S0306939962100000005259</IBAN>
+				</Id>
+			</CdtrAcct>
+			<RmtInf>
+				<Ustrd>ASMIA DOC RAG B000101-B000103-CIG:B47AB5FC6A</Ustrd>
+			</RmtInf>
+		</CdtTrfTxInf>
+		<CdtTrfTxInf>
+			<PmtId>
+				<InstrId>24</InstrId>
+				<EndToEndId>30124</EndToEndId>
+			</PmtId>
+			<PmtTpInf>
+				<CtgyPurp>
+					<Cd>SUPP</Cd>
+				</CtgyPurp>
+			</PmtTpInf>
+			<Amt>
+				<InstdAmt Ccy="EUR">1188.25</InstdAmt>
+			</Amt>
+			<Cdtr>
+				<Nm>SACCHI GIUSEPPE S.p.A.</Nm>
+				<PstlAdr>
+					<TwnNm>BARZANÒ</TwnNm>
+					<AdrLine> via privata G. Sacchi n. 2</AdrLine>
+				</PstlAdr>
+			</Cdtr>
+			<CdtrAcct>
+				<Id>
+					<IBAN>IT34T0100520400000000002621</IBAN>
+				</Id>
+			</CdtrAcct>
+			<RmtInf>
+				<Ustrd>ASMIA DOC RAG 1300031964-1300034936-CIG:9796815B7B</Ustrd>
+			</RmtInf>
+		</CdtTrfTxInf>
+		<CdtTrfTxInf>
+			<PmtId>
+				<InstrId>25</InstrId>
+				<EndToEndId>30125</EndToEndId>
+			</PmtId>
+			<PmtTpInf>
+				<CtgyPurp>
+					<Cd>SUPP</Cd>
+				</CtgyPurp>
+			</PmtTpInf>
+			<Amt>
+				<InstdAmt Ccy="EUR">2312.74</InstdAmt>
+			</Amt>
+			<Cdtr>
+				<Nm>GARDNER DENVER S.r.L. - Divisione ROBUSCHI</Nm>
+				<PstlAdr>
+					<TwnNm>PARMA</TwnNm>
+					<AdrLine>Via San Leonardo n.71/A</AdrLine>
+				</PstlAdr>
+			</Cdtr>
+			<CdtrAcct>
+				<Id>
+					<IBAN>IT33W0538712703000000503265</IBAN>
+				</Id>
+			</CdtrAcct>
+			<RmtInf>
+				<Ustrd>ASMIA DOC RAG 0941115166-0941115430-CIG:9368142357</Ustrd>
+			</RmtInf>
+		</CdtTrfTxInf>
+		<CdtTrfTxInf>
+			<PmtId>
+				<InstrId>26</InstrId>
+				<EndToEndId>30126</EndToEndId>
+			</PmtId>
+			<PmtTpInf>
+				<CtgyPurp>
+					<Cd>SUPP</Cd>
+				</CtgyPurp>
+			</PmtTpInf>
+			<Amt>
+				<InstdAmt Ccy="EUR">21312.67</InstdAmt>
+			</Amt>
+			<Cdtr>
+				<Nm>IDROCLEAN SRL</Nm>
+				<PstlAdr>
+					<TwnNm>Casirate DAdda</TwnNm>
+					<AdrLine>Via dellIndustria 11/15</AdrLine>
+				</PstlAdr>
+			</Cdtr>
+			<CdtrAcct>
+				<Id>
+					<IBAN>IT89C0306953641000004488101</IBAN>
+				</Id>
+			</CdtrAcct>
+			<RmtInf>
+				<Ustrd>ASMIA DOC RAG 12100RI26000152-12100RI26000153-CIG:7157612845</Ustrd>
+			</RmtInf>
+		</CdtTrfTxInf>
+		<CdtTrfTxInf>
+			<PmtId>
+				<InstrId>27</InstrId>
+				<EndToEndId>30127</EndToEndId>
+			</PmtId>
+			<PmtTpInf>
+				<CtgyPurp>
+					<Cd>SUPP</Cd>
+				</CtgyPurp>
+			</PmtTpInf>
+			<Amt>
+				<InstdAmt Ccy="EUR">2022</InstdAmt>
+			</Amt>
+			<Cdtr>
+				<Nm>EDENRED ITALIA S.R.L.</Nm>
+				<PstlAdr>
+					<TwnNm>MILANO</TwnNm>
+					<AdrLine>Via G.B. Pirelli n.18, Milano</AdrLine>
+				</PstlAdr>
+			</Cdtr>
+			<CdtrAcct>
+				<Id>
+					<IBAN>IT28T0333201600000001112420</IBAN>
+				</Id>
+			</CdtrAcct>
+			<RmtInf>
+				<Ustrd>ASMIA DOC RAG B03661-B70744-M00360-CIG:B7BB7CD73B</Ustrd>
+			</RmtInf>
+		</CdtTrfTxInf>
+		<CdtTrfTxInf>
+			<PmtId>
+				<InstrId>28</InstrId>
+				<EndToEndId>30128</EndToEndId>
+			</PmtId>
+			<PmtTpInf>
+				<CtgyPurp>
+					<Cd>SUPP</Cd>
+				</CtgyPurp>
+			</PmtTpInf>
+			<Amt>
+				<InstdAmt Ccy="EUR">6163.38</InstdAmt>
+			</Amt>
+			<Cdtr>
+				<Nm>LI.BO SRL</Nm>
+				<PstlAdr>
+					<TwnNm>VIGGIANO</TwnNm>
+					<AdrLine>C/da Cembrina snc</AdrLine>
+				</PstlAdr>
+			</Cdtr>
+			<CdtrAcct>
+				<Id>
+					<IBAN>IT95C0878442080010000018515</IBAN>
+				</Id>
+			</CdtrAcct>
+			<RmtInf>
+				<Ustrd>ASMIA DOC RAG 3/3/20-3/3/52-3/3/106-3/3/107-3/3/161-CIG:B26AE93E80</Ustrd>
+			</RmtInf>
+		</CdtTrfTxInf>
+		<CdtTrfTxInf>
+			<PmtId>
+				<InstrId>29</InstrId>
+				<EndToEndId>30129</EndToEndId>
+			</PmtId>
+			<PmtTpInf>
+				<CtgyPurp>
+					<Cd>SUPP</Cd>
+				</CtgyPurp>
+			</PmtTpInf>
+			<Amt>
+				<InstdAmt Ccy="EUR">2236.8</InstdAmt>
+			</Amt>
+			<Cdtr>
+				<Nm>SISTEMA ECOLOGIA S.r.L.</Nm>
+				<PstlAdr>
+					<TwnNm>MORTARA</TwnNm>
+					<AdrLine>VIA XX SETTEMBRE, 73</AdrLine>
+				</PstlAdr>
+			</Cdtr>
+			<CdtrAcct>
+				<Id>
+					<IBAN>IT58E0344023000000000680000</IBAN>
+				</Id>
+			</CdtrAcct>
+			<RmtInf>
+				<Ustrd>ASMIA DOC RAG 000112/2026-000266/2026-CIG:B70668D455</Ustrd>
+			</RmtInf>
+		</CdtTrfTxInf>
+	</PmtInf>
+</CBIPaymentRequest>

@@ -1,0 +1,712 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CBIPaymentRequest xmlns="urn:CBI:xsd:CBIPaymentRequest.00.04.00" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:CBI:xsd:CBIPaymentRequest.00.04.00 CBIPaymentRequest.00.04.00.xsd">
+	<GrpHdr>
+		<MsgId>779</MsgId>
+		<CreDtTm>2026-04-02T08:36:57.5757</CreDtTm>
+		<NbOfTxs>23</NbOfTxs>
+		<CtrlSum>74183.6</CtrlSum>
+		<InitgPty>
+			<Id>
+				<OrgId>
+					<Othr>
+						<Id>0450270F</Id>
+						<Issr>CBI</Issr>
+					</Othr>
+				</OrgId>
+			</Id>
+		</InitgPty>
+	</GrpHdr>
+	<PmtInf>
+		<PmtInfId>779</PmtInfId>
+		<PmtMtd>TRF</PmtMtd>
+		<PmtTpInf>
+			<SvcLvl>
+				<Cd>SEPA</Cd>
+			</SvcLvl>
+		</PmtTpInf>
+		<ReqdExctnDt>2026-04-02</ReqdExctnDt>
+		<Dbtr>
+			<Nm>NUOVO TESTO PREDEFINITO</Nm>
+		</Dbtr>
+		<DbtrAcct>
+			<Id>
+				<IBAN>IT37R0569656070000013795X69</IBAN>
+			</Id>
+		</DbtrAcct>
+		<DbtrAgt>
+			<FinInstnId>
+				<ClrSysMmbId>
+					<MmbId>05696</MmbId>
+				</ClrSysMmbId>
+			</FinInstnId>
+		</DbtrAgt>
+		<ChrgBr>SLEV</ChrgBr>
+		<CdtTrfTxInf>
+			<PmtId>
+				<InstrId>1</InstrId>
+				<EndToEndId>7791</EndToEndId>
+			</PmtId>
+			<PmtTpInf>
+				<CtgyPurp>
+					<Cd>SUPP</Cd>
+				</CtgyPurp>
+			</PmtTpInf>
+			<Amt>
+				<InstdAmt Ccy="EUR">409.09</InstdAmt>
+			</Amt>
+			<Cdtr>
+				<Nm>ALBERGO DELLA TORRE di ROSSI LORENZO</Nm>
+				<PstlAdr>
+					<TwnNm>MORTARA</TwnNm>
+					<AdrLine>VIA CANTÙ, 13</AdrLine>
+				</PstlAdr>
+			</Cdtr>
+			<CdtrAcct>
+				<Id>
+					<IBAN>IT89X0200856070000010125176</IBAN>
+				</Id>
+			</CdtrAcct>
+			<RmtInf>
+				<Ustrd>ASMARE DOC. 1001 DEL 17/12/2025 CIG:BAED602B9F</Ustrd>
+			</RmtInf>
+		</CdtTrfTxInf>
+		<CdtTrfTxInf>
+			<PmtId>
+				<InstrId>2</InstrId>
+				<EndToEndId>7792</EndToEndId>
+			</PmtId>
+			<PmtTpInf>
+				<CtgyPurp>
+					<Cd>SUPP</Cd>
+				</CtgyPurp>
+			</PmtTpInf>
+			<Amt>
+				<InstdAmt Ccy="EUR">37708.16</InstdAmt>
+			</Amt>
+			<Cdtr>
+				<Nm>A. S. MORTARA S.p.A. AZIENDA SERVIZI MORTARA S.P.A.</Nm>
+				<PstlAdr>
+					<TwnNm>MORTARA</TwnNm>
+					<AdrLine>VIA T. VECELLIO, 540</AdrLine>
+				</PstlAdr>
+			</Cdtr>
+			<CdtrAcct>
+				<Id>
+					<IBAN>IT12B0569656070000012300X29</IBAN>
+				</Id>
+			</CdtrAcct>
+			<RmtInf>
+				<Ustrd>ASMARE DOC. 00000000001 DEL 20/01/2026 CIG:</Ustrd>
+			</RmtInf>
+		</CdtTrfTxInf>
+		<CdtTrfTxInf>
+			<PmtId>
+				<InstrId>3</InstrId>
+				<EndToEndId>7793</EndToEndId>
+			</PmtId>
+			<PmtTpInf>
+				<CtgyPurp>
+					<Cd>SUPP</Cd>
+				</CtgyPurp>
+			</PmtTpInf>
+			<Amt>
+				<InstdAmt Ccy="EUR">1200</InstdAmt>
+			</Amt>
+			<Cdtr>
+				<Nm>OQEMA S.p.A. - EVS</Nm>
+				<PstlAdr>
+					<TwnNm>ASSAGO</TwnNm>
+					<AdrLine>VIA ROGGIA BARTOLOMEA 7</AdrLine>
+				</PstlAdr>
+			</Cdtr>
+			<CdtrAcct>
+				<Id>
+					<IBAN>IT51C0100511300000000005138</IBAN>
+				</Id>
+			</CdtrAcct>
+			<RmtInf>
+				<Ustrd>ASMARE DOC. 26-00569 DEL 19/01/2026 CIG:9142276CCF</Ustrd>
+			</RmtInf>
+		</CdtTrfTxInf>
+		<CdtTrfTxInf>
+			<PmtId>
+				<InstrId>4</InstrId>
+				<EndToEndId>7794</EndToEndId>
+			</PmtId>
+			<PmtTpInf>
+				<CtgyPurp>
+					<Cd>SUPP</Cd>
+				</CtgyPurp>
+			</PmtTpInf>
+			<Amt>
+				<InstdAmt Ccy="EUR">571.64</InstdAmt>
+			</Amt>
+			<Cdtr>
+				<Nm>UBEZIO Ferramenta S.r.L.</Nm>
+				<PstlAdr>
+					<TwnNm>GARLASCO</TwnNm>
+					<AdrLine>PIAZZA REPUBBLICA, 21</AdrLine>
+				</PstlAdr>
+			</Cdtr>
+			<CdtrAcct>
+				<Id>
+					<IBAN>IT03N0538756012000047632719</IBAN>
+				</Id>
+			</CdtrAcct>
+			<RmtInf>
+				<Ustrd>ASMARE DOC. S00002 DEL 31/01/2026 CIG:B6FA3A6DAA</Ustrd>
+			</RmtInf>
+		</CdtTrfTxInf>
+		<CdtTrfTxInf>
+			<PmtId>
+				<InstrId>5</InstrId>
+				<EndToEndId>7795</EndToEndId>
+			</PmtId>
+			<PmtTpInf>
+				<CtgyPurp>
+					<Cd>SUPP</Cd>
+				</CtgyPurp>
+			</PmtTpInf>
+			<Amt>
+				<InstdAmt Ccy="EUR">2047.89</InstdAmt>
+			</Amt>
+			<Cdtr>
+				<Nm>UBEZIO Ferramenta S.r.L.</Nm>
+				<PstlAdr>
+					<TwnNm>GARLASCO</TwnNm>
+					<AdrLine>PIAZZA REPUBBLICA, 21</AdrLine>
+				</PstlAdr>
+			</Cdtr>
+			<CdtrAcct>
+				<Id>
+					<IBAN>IT03N0538756012000047632719</IBAN>
+				</Id>
+			</CdtrAcct>
+			<RmtInf>
+				<Ustrd>ASMARE DOC. S00003 DEL 31/01/2026 CIG:97023822EA</Ustrd>
+			</RmtInf>
+		</CdtTrfTxInf>
+		<CdtTrfTxInf>
+			<PmtId>
+				<InstrId>6</InstrId>
+				<EndToEndId>7796</EndToEndId>
+			</PmtId>
+			<PmtTpInf>
+				<CtgyPurp>
+					<Cd>SUPP</Cd>
+				</CtgyPurp>
+			</PmtTpInf>
+			<Amt>
+				<InstdAmt Ccy="EUR">520.83</InstdAmt>
+			</Amt>
+			<Cdtr>
+				<Nm>FIREWALL S.r.L. Information Technology</Nm>
+				<PstlAdr>
+					<TwnNm>VIGEVANO</TwnNm>
+					<AdrLine>VIA MONTE SAN GABRIELE, 1</AdrLine>
+				</PstlAdr>
+			</Cdtr>
+			<CdtrAcct>
+				<Id>
+					<IBAN>IT75E0103023001000001199867</IBAN>
+				</Id>
+			</CdtrAcct>
+			<RmtInf>
+				<Ustrd>ASMARE DOC. 83 DEL 31/01/2026 CIG:A044F15B96</Ustrd>
+			</RmtInf>
+		</CdtTrfTxInf>
+		<CdtTrfTxInf>
+			<PmtId>
+				<InstrId>7</InstrId>
+				<EndToEndId>7797</EndToEndId>
+			</PmtId>
+			<PmtTpInf>
+				<CtgyPurp>
+					<Cd>SUPP</Cd>
+				</CtgyPurp>
+			</PmtTpInf>
+			<Amt>
+				<InstdAmt Ccy="EUR">497.95</InstdAmt>
+			</Amt>
+			<Cdtr>
+				<Nm>VI.COS. VIGEVANO COSTRUZIONI S.r.L.</Nm>
+				<PstlAdr>
+					<TwnNm>VIGEVANO</TwnNm>
+					<AdrLine>VIA VECCHIA DI GAMBOLO, 13/B</AdrLine>
+				</PstlAdr>
+			</Cdtr>
+			<CdtrAcct>
+				<Id>
+					<IBAN>IT62X0503423000000000008945</IBAN>
+				</Id>
+			</CdtrAcct>
+			<RmtInf>
+				<Ustrd>ASMARE DOC. 21 DEL 31/01/2026 CIG:Z19366EF73</Ustrd>
+			</RmtInf>
+		</CdtTrfTxInf>
+		<CdtTrfTxInf>
+			<PmtId>
+				<InstrId>8</InstrId>
+				<EndToEndId>7798</EndToEndId>
+			</PmtId>
+			<PmtTpInf>
+				<CtgyPurp>
+					<Cd>SUPP</Cd>
+				</CtgyPurp>
+			</PmtTpInf>
+			<Amt>
+				<InstdAmt Ccy="EUR">137</InstdAmt>
+			</Amt>
+			<Cdtr>
+				<Nm>ZUCCOLO S.r.L. - Materiali edili</Nm>
+				<PstlAdr>
+					<TwnNm>CILAVEGNA</TwnNm>
+					<AdrLine>VIA GRAVELLONA, 37</AdrLine>
+				</PstlAdr>
+			</Cdtr>
+			<CdtrAcct>
+				<Id>
+					<IBAN>IT18B0503456070000000009861</IBAN>
+				</Id>
+			</CdtrAcct>
+			<RmtInf>
+				<Ustrd>ASMARE DOC. 2 / PA DEL 31/01/2026 CIG:ZFA35B904B</Ustrd>
+			</RmtInf>
+		</CdtTrfTxInf>
+		<CdtTrfTxInf>
+			<PmtId>
+				<InstrId>9</InstrId>
+				<EndToEndId>7799</EndToEndId>
+			</PmtId>
+			<PmtTpInf>
+				<CtgyPurp>
+					<Cd>SUPP</Cd>
+				</CtgyPurp>
+			</PmtTpInf>
+			<Amt>
+				<InstdAmt Ccy="EUR">454.31</InstdAmt>
+			</Amt>
+			<Cdtr>
+				<Nm>GALLERYCAR S.r.L.</Nm>
+				<PstlAdr>
+					<TwnNm>MORTARA</TwnNm>
+					<AdrLine>VIA RAFFAELLO SANZIO, 26/BIS</AdrLine>
+				</PstlAdr>
+			</Cdtr>
+			<CdtrAcct>
+				<Id>
+					<IBAN>IT11X0569656070000013944X24</IBAN>
+				</Id>
+			</CdtrAcct>
+			<RmtInf>
+				<Ustrd>ASMARE DOC. FPR 255/25 DEL 12/11/2025 CIG:B0F83F333B</Ustrd>
+			</RmtInf>
+		</CdtTrfTxInf>
+		<CdtTrfTxInf>
+			<PmtId>
+				<InstrId>10</InstrId>
+				<EndToEndId>77910</EndToEndId>
+			</PmtId>
+			<PmtTpInf>
+				<CtgyPurp>
+					<Cd>SUPP</Cd>
+				</CtgyPurp>
+			</PmtTpInf>
+			<Amt>
+				<InstdAmt Ccy="EUR">673.4</InstdAmt>
+			</Amt>
+			<Cdtr>
+				<Nm>ASMia S.r.L.</Nm>
+				<PstlAdr>
+					<TwnNm>MORTARA</TwnNm>
+					<AdrLine>VIA TIZIANO VECELLIO, 540</AdrLine>
+				</PstlAdr>
+			</Cdtr>
+			<CdtrAcct>
+				<Id>
+					<IBAN>IT54Q0569656070000012703X44</IBAN>
+				</Id>
+			</CdtrAcct>
+			<RmtInf>
+				<Ustrd>ASMARE DOC. 00000000003 DEL 30/01/2026 CIG:</Ustrd>
+			</RmtInf>
+		</CdtTrfTxInf>
+		<CdtTrfTxInf>
+			<PmtId>
+				<InstrId>11</InstrId>
+				<EndToEndId>77911</EndToEndId>
+			</PmtId>
+			<PmtTpInf>
+				<CtgyPurp>
+					<Cd>SUPP</Cd>
+				</CtgyPurp>
+			</PmtTpInf>
+			<Amt>
+				<InstdAmt Ccy="EUR">448.9</InstdAmt>
+			</Amt>
+			<Cdtr>
+				<Nm>COLLI PIETRO S.r.L. - a socio unico</Nm>
+				<PstlAdr>
+					<TwnNm>MORTARA</TwnNm>
+					<AdrLine>CORSO TORINO, 69</AdrLine>
+				</PstlAdr>
+			</Cdtr>
+			<CdtrAcct>
+				<Id>
+					<IBAN>IT70E0306956071100000015371</IBAN>
+				</Id>
+			</CdtrAcct>
+			<RmtInf>
+				<Ustrd>ASMARE DOC. 19 DEL 31/01/2026 CIG:B70630AE71</Ustrd>
+			</RmtInf>
+		</CdtTrfTxInf>
+		<CdtTrfTxInf>
+			<PmtId>
+				<InstrId>12</InstrId>
+				<EndToEndId>77912</EndToEndId>
+			</PmtId>
+			<PmtTpInf>
+				<CtgyPurp>
+					<Cd>SUPP</Cd>
+				</CtgyPurp>
+			</PmtTpInf>
+			<Amt>
+				<InstdAmt Ccy="EUR">1050</InstdAmt>
+			</Amt>
+			<Cdtr>
+				<Nm>ISWEB S.p.A.</Nm>
+				<PstlAdr>
+					<TwnNm>CAPPELLE DEI MARSI</TwnNm>
+					<AdrLine>via Tiburtina Valeria Km. 112,500</AdrLine>
+				</PstlAdr>
+			</Cdtr>
+			<CdtrAcct>
+				<Id>
+					<IBAN>IT11E0103040443000063509384</IBAN>
+				</Id>
+			</CdtrAcct>
+			<RmtInf>
+				<Ustrd>ASMARE DOC. 15 DEL 07/01/2026 CIG:B5FA69BE12</Ustrd>
+			</RmtInf>
+		</CdtTrfTxInf>
+		<CdtTrfTxInf>
+			<PmtId>
+				<InstrId>13</InstrId>
+				<EndToEndId>77913</EndToEndId>
+			</PmtId>
+			<PmtTpInf>
+				<CtgyPurp>
+					<Cd>SUPP</Cd>
+				</CtgyPurp>
+			</PmtTpInf>
+			<Amt>
+				<InstdAmt Ccy="EUR">1404.29</InstdAmt>
+			</Amt>
+			<Cdtr>
+				<Nm>FAVINI COSTRUZIONI Srl</Nm>
+				<PstlAdr>
+					<TwnNm>BRESCIA</TwnNm>
+					<AdrLine>Via Bose, 1/BIS</AdrLine>
+				</PstlAdr>
+			</Cdtr>
+			<CdtrAcct>
+				<Id>
+					<IBAN>IT26R0503420504000000018531</IBAN>
+				</Id>
+			</CdtrAcct>
+			<RmtInf>
+				<Ustrd>ASMARE DOC. 000003/26 DEL 15/01/2026 CIG:79297160A8</Ustrd>
+			</RmtInf>
+		</CdtTrfTxInf>
+		<CdtTrfTxInf>
+			<PmtId>
+				<InstrId>14</InstrId>
+				<EndToEndId>77914</EndToEndId>
+			</PmtId>
+			<PmtTpInf>
+				<CtgyPurp>
+					<Cd>SUPP</Cd>
+				</CtgyPurp>
+			</PmtTpInf>
+			<Amt>
+				<InstdAmt Ccy="EUR">1410.12</InstdAmt>
+			</Amt>
+			<Cdtr>
+				<Nm>F.B.L. di GLORIA LANZAROTTI &amp; C. S.a.S.</Nm>
+				<PstlAdr>
+					<TwnNm>MORTARA</TwnNm>
+					<AdrLine>Via Mattei n. 1</AdrLine>
+				</PstlAdr>
+			</Cdtr>
+			<CdtrAcct>
+				<Id>
+					<IBAN>IT27Y0569623000000002844X50</IBAN>
+				</Id>
+			</CdtrAcct>
+			<RmtInf>
+				<Ustrd>ASMARE DOC. 6 DEL 26/01/2026 CIG:Z6C3521A80</Ustrd>
+			</RmtInf>
+		</CdtTrfTxInf>
+		<CdtTrfTxInf>
+			<PmtId>
+				<InstrId>15</InstrId>
+				<EndToEndId>77915</EndToEndId>
+			</PmtId>
+			<PmtTpInf>
+				<CtgyPurp>
+					<Cd>SUPP</Cd>
+				</CtgyPurp>
+			</PmtTpInf>
+			<Amt>
+				<InstdAmt Ccy="EUR">350</InstdAmt>
+			</Amt>
+			<Cdtr>
+				<Nm>TEAMSYSTEM S.p.A.</Nm>
+				<PstlAdr>
+					<TwnNm>PESARO</TwnNm>
+					<AdrLine>via Sandro Pertini, n. 88</AdrLine>
+				</PstlAdr>
+			</Cdtr>
+			<CdtrAcct>
+				<Id>
+					<IBAN>IT54O0306913308100000001323</IBAN>
+				</Id>
+			</CdtrAcct>
+			<RmtInf>
+				<Ustrd>ASMARE DOC. 3861/1N DEL 07/01/2026 CIG:Z9E3A1281B</Ustrd>
+			</RmtInf>
+		</CdtTrfTxInf>
+		<CdtTrfTxInf>
+			<PmtId>
+				<InstrId>16</InstrId>
+				<EndToEndId>77916</EndToEndId>
+			</PmtId>
+			<PmtTpInf>
+				<CtgyPurp>
+					<Cd>SUPP</Cd>
+				</CtgyPurp>
+			</PmtTpInf>
+			<Amt>
+				<InstdAmt Ccy="EUR">127</InstdAmt>
+			</Amt>
+			<Cdtr>
+				<Nm>MEDICAL WORK CENTER S.r.l.</Nm>
+				<PstlAdr>
+					<TwnNm>VIGEVANO</TwnNm>
+					<AdrLine>via Manara Negrone n. 31</AdrLine>
+				</PstlAdr>
+			</Cdtr>
+			<CdtrAcct>
+				<Id>
+					<IBAN>IT40H0844023000000000271417</IBAN>
+				</Id>
+			</CdtrAcct>
+			<RmtInf>
+				<Ustrd>ASMARE DOC. 262 DEL 31/01/2026 CIG:B63EED2E19</Ustrd>
+			</RmtInf>
+		</CdtTrfTxInf>
+		<CdtTrfTxInf>
+			<PmtId>
+				<InstrId>17</InstrId>
+				<EndToEndId>77917</EndToEndId>
+			</PmtId>
+			<PmtTpInf>
+				<CtgyPurp>
+					<Cd>SUPP</Cd>
+				</CtgyPurp>
+			</PmtTpInf>
+			<Amt>
+				<InstdAmt Ccy="EUR">555</InstdAmt>
+			</Amt>
+			<Cdtr>
+				<Nm>EMIAMBIENTE S.R.L.</Nm>
+				<PstlAdr>
+					<TwnNm>TORINO</TwnNm>
+					<AdrLine>Via Reiss Romoli n.265/10</AdrLine>
+				</PstlAdr>
+			</Cdtr>
+			<CdtrAcct>
+				<Id>
+					<IBAN>IT13G0306901009100000066154</IBAN>
+				</Id>
+			</CdtrAcct>
+			<RmtInf>
+				<Ustrd>ASMARE DOC. 000012/2025 DEL 30/01/2026 CIG:B85CCE1057</Ustrd>
+			</RmtInf>
+		</CdtTrfTxInf>
+		<CdtTrfTxInf>
+			<PmtId>
+				<InstrId>18</InstrId>
+				<EndToEndId>77918</EndToEndId>
+			</PmtId>
+			<PmtTpInf>
+				<CtgyPurp>
+					<Cd>SUPP</Cd>
+				</CtgyPurp>
+			</PmtTpInf>
+			<Amt>
+				<InstdAmt Ccy="EUR">608</InstdAmt>
+			</Amt>
+			<Cdtr>
+				<Nm>GAESCO S.r.l.</Nm>
+				<PstlAdr>
+					<TwnNm>MILANO</TwnNm>
+					<AdrLine>via Bernardo Quaranta n. 40</AdrLine>
+				</PstlAdr>
+			</Cdtr>
+			<CdtrAcct>
+				<Id>
+					<IBAN>IT42X0569623000000003327X48</IBAN>
+				</Id>
+			</CdtrAcct>
+			<RmtInf>
+				<Ustrd>ASMARE DOC. 23SP DEL 28/02/2026 CIG:B9BADC1D52</Ustrd>
+			</RmtInf>
+		</CdtTrfTxInf>
+		<CdtTrfTxInf>
+			<PmtId>
+				<InstrId>19</InstrId>
+				<EndToEndId>77919</EndToEndId>
+			</PmtId>
+			<PmtTpInf>
+				<CtgyPurp>
+					<Cd>SUPP</Cd>
+				</CtgyPurp>
+			</PmtTpInf>
+			<Amt>
+				<InstdAmt Ccy="EUR">6440</InstdAmt>
+			</Amt>
+			<Cdtr>
+				<Nm>BRENNTAG S.P.A.</Nm>
+				<PstlAdr>
+					<TwnNm>ASSAGO</TwnNm>
+					<AdrLine>Strada 6 - Palazzo A/13</AdrLine>
+				</PstlAdr>
+			</Cdtr>
+			<CdtrAcct>
+				<Id>
+					<IBAN>IT59K0306933033100000015735</IBAN>
+				</Id>
+			</CdtrAcct>
+			<RmtInf>
+				<Ustrd>ASMARE DOC. 3288 DEL 22/01/2026 CIG:B9BB437242</Ustrd>
+			</RmtInf>
+		</CdtTrfTxInf>
+		<CdtTrfTxInf>
+			<PmtId>
+				<InstrId>20</InstrId>
+				<EndToEndId>77920</EndToEndId>
+			</PmtId>
+			<PmtTpInf>
+				<CtgyPurp>
+					<Cd>SUPP</Cd>
+				</CtgyPurp>
+			</PmtTpInf>
+			<Amt>
+				<InstdAmt Ccy="EUR">10269.03</InstdAmt>
+			</Amt>
+			<Cdtr>
+				<Nm>ABONECO s.r.l.</Nm>
+				<PstlAdr>
+					<TwnNm>PARONA</TwnNm>
+					<AdrLine>STRADA PROVINCIALE 494 KM. 35</AdrLine>
+				</PstlAdr>
+			</Cdtr>
+			<CdtrAcct>
+				<Id>
+					<IBAN>IT50Z0623056070000030996059</IBAN>
+				</Id>
+			</CdtrAcct>
+			<RmtInf>
+				<Ustrd>ASMARE DOC RAG 000053-000054-CIG:8780564E9F</Ustrd>
+			</RmtInf>
+		</CdtTrfTxInf>
+		<CdtTrfTxInf>
+			<PmtId>
+				<InstrId>21</InstrId>
+				<EndToEndId>77921</EndToEndId>
+			</PmtId>
+			<PmtTpInf>
+				<CtgyPurp>
+					<Cd>SUPP</Cd>
+				</CtgyPurp>
+			</PmtTpInf>
+			<Amt>
+				<InstdAmt Ccy="EUR">2156.8</InstdAmt>
+			</Amt>
+			<Cdtr>
+				<Nm>EDENRED ITALIA S.R.L.</Nm>
+				<PstlAdr>
+					<TwnNm>MILANO</TwnNm>
+					<AdrLine>VIA G.B. PIRELLI, 18</AdrLine>
+				</PstlAdr>
+			</Cdtr>
+			<CdtrAcct>
+				<Id>
+					<IBAN>IT82Z0103001661000001180107</IBAN>
+				</Id>
+			</CdtrAcct>
+			<RmtInf>
+				<Ustrd>ASMARE DOC RAG B03662-B48675-B70743-M00390-E19541-CIG:B7BB941A36</Ustrd>
+			</RmtInf>
+		</CdtTrfTxInf>
+		<CdtTrfTxInf>
+			<PmtId>
+				<InstrId>22</InstrId>
+				<EndToEndId>77922</EndToEndId>
+			</PmtId>
+			<PmtTpInf>
+				<CtgyPurp>
+					<Cd>SUPP</Cd>
+				</CtgyPurp>
+			</PmtTpInf>
+			<Amt>
+				<InstdAmt Ccy="EUR">3105.19</InstdAmt>
+			</Amt>
+			<Cdtr>
+				<Nm>LI.BO Srl</Nm>
+				<PstlAdr>
+					<TwnNm>VIGGIANO</TwnNm>
+					<AdrLine>c.da Case Rosse, snc</AdrLine>
+				</PstlAdr>
+			</Cdtr>
+			<CdtrAcct>
+				<Id>
+					<IBAN>IT95C0878442080010000018515</IBAN>
+				</Id>
+			</CdtrAcct>
+			<RmtInf>
+				<Ustrd>ASMARE DOC RAG 3/3/12-3/3/78-3/3/138-CIG:A04510119C</Ustrd>
+			</RmtInf>
+		</CdtTrfTxInf>
+		<CdtTrfTxInf>
+			<PmtId>
+				<InstrId>23</InstrId>
+				<EndToEndId>77923</EndToEndId>
+			</PmtId>
+			<PmtTpInf>
+				<CtgyPurp>
+					<Cd>SUPP</Cd>
+				</CtgyPurp>
+			</PmtTpInf>
+			<Amt>
+				<InstdAmt Ccy="EUR">2039</InstdAmt>
+			</Amt>
+			<Cdtr>
+				<Nm>EUROSERVICE S.r.l.</Nm>
+				<PstlAdr>
+					<TwnNm>GROPELLO CAIROLI</TwnNm>
+					<AdrLine>via Bergamo n. 8</AdrLine>
+				</PstlAdr>
+			</Cdtr>
+			<CdtrAcct>
+				<Id>
+					<IBAN>IT39M0538711301000046066022</IBAN>
+				</Id>
+			</CdtrAcct>
+			<RmtInf>
+				<Ustrd>ASMARE DOC RAG 15/2026-16/2026-CIG:B9E7172EB5</Ustrd>
+			</RmtInf>
+		</CdtTrfTxInf>
+	</PmtInf>
+</CBIPaymentRequest>
