@@ -3,17 +3,23 @@
 import json
 import os
 import re
+import sys
 import shutil
+import datetime
 import tkinter as tk
 from tkinter import filedialog, messagebox
 
 import customtkinter as ctk
 
 
-APP_VERSION = "Versione 1.1.0"
+APP_VERSION = "Versione 1.1.3"
 CONFIG_FILE = "xml_nm_editor_config.json"
-DEFAULT_SEARCH_TEXT = "AZIENDA SERVIZI MORTARA SPA"
 DEFAULT_REPLACEMENT_TEXT = "NUOVO TESTO PREDEFINITO"
+
+DBTR_TAG_PATTERN = re.compile(
+    r'(<(?:(?P<prefix>[A-Za-z_][\w.\-]*)\:)?Dbtr(?P<attrs>\s*[^>]*)>)(?P<content>.*?)(</(?:(?P=prefix)\:)?Dbtr\s*>)',
+    re.DOTALL
+)
 
 NM_TAG_PATTERN = re.compile(
     r'(<(?:(?P<prefix>[A-Za-z_][\w.\-]*)\:)?Nm(?P<attrs>\s*[^>]*)>)(?P<content>.*?)(</(?:(?P=prefix)\:)?Nm\s*>)',
@@ -21,10 +27,36 @@ NM_TAG_PATTERN = re.compile(
 )
 
 
+def get_application_base_dir():
+    if getattr(sys, "frozen", False):
+        return os.path.dirname(os.path.abspath(sys.executable))
+    return os.path.dirname(os.path.abspath(__file__))
+
+
+APP_BASE_DIR = get_application_base_dir()
+LOG_DIR = os.path.join(APP_BASE_DIR, "logs")
+LOG_FILE = os.path.join(LOG_DIR, "xml_nm_editor_activity.log")
+
+
+def ensure_log_dir():
+    if not os.path.exists(LOG_DIR):
+        os.makedirs(LOG_DIR)
+
+
+def append_activity_log(message):
+    try:
+        ensure_log_dir()
+        timestamp = datetime.datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+        with open(LOG_FILE, "a", encoding="utf-8") as f:
+            f.write("[" + timestamp + "] " + message + "\n")
+    except Exception:
+        pass
+
+
 def load_config():
     if not os.path.exists(CONFIG_FILE):
+        append_activity_log("Configurazione non trovata, uso valori predefiniti.")
         return {
-            "search_text": DEFAULT_SEARCH_TEXT,
             "replacement_text": DEFAULT_REPLACEMENT_TEXT
         }
 
@@ -32,25 +64,28 @@ def load_config():
         with open(CONFIG_FILE, "r", encoding="utf-8") as f:
             data = json.load(f)
 
+        replacement_text = data.get("replacement_text", DEFAULT_REPLACEMENT_TEXT)
+
+        append_activity_log("Configurazione caricata correttamente.")
         return {
-            "search_text": data.get("search_text", DEFAULT_SEARCH_TEXT),
-            "replacement_text": data.get("replacement_text", DEFAULT_REPLACEMENT_TEXT)
+            "replacement_text": replacement_text
         }
-    except Exception:
+    except Exception as e:
+        append_activity_log("Errore caricamento configurazione: " + str(e))
         return {
-            "search_text": DEFAULT_SEARCH_TEXT,
             "replacement_text": DEFAULT_REPLACEMENT_TEXT
         }
 
 
-def save_config(search_text, replacement_text):
+def save_config(replacement_text):
     data = {
-        "search_text": search_text,
         "replacement_text": replacement_text
     }
 
     with open(CONFIG_FILE, "w", encoding="utf-8") as f:
         json.dump(data, f, indent=4, ensure_ascii=False)
+
+    append_activity_log("Configurazione salvata. Nuovo testo sostitutivo predefinito: " + replacement_text)
 
 
 def detect_file_encoding_and_bom(file_path):
@@ -102,28 +137,40 @@ def preserve_inner_spacing(original_content, replacement_text):
     return leading + replacement_text + trailing
 
 
-def replace_nm_values_in_text(xml_text, search_text, replacement_text):
+def replace_dbtr_nm_values_in_text(xml_text, replacement_text):
     modified_count = 0
 
-    def replacer(match):
+    def dbtr_replacer(dbtr_match):
         nonlocal modified_count
 
-        opening_tag = match.group(1)
-        content = match.group("content")
-        closing_tag = match.group(5)
+        opening_tag = dbtr_match.group(1)
+        dbtr_content = dbtr_match.group("content")
+        closing_tag = dbtr_match.group(5)
 
-        if content.strip() == search_text:
+        def nm_replacer(nm_match):
+            nonlocal modified_count
+
+            nm_opening_tag = nm_match.group(1)
+            nm_content = nm_match.group("content")
+            nm_closing_tag = nm_match.group(5)
+
             modified_count += 1
-            new_content = preserve_inner_spacing(content, replacement_text)
-            return opening_tag + new_content + closing_tag
+            new_nm_content = preserve_inner_spacing(nm_content, replacement_text)
 
-        return match.group(0)
+            return nm_opening_tag + new_nm_content + nm_closing_tag
 
-    new_text = NM_TAG_PATTERN.sub(replacer, xml_text)
+        new_dbtr_content, replacements = NM_TAG_PATTERN.subn(nm_replacer, dbtr_content, count=1)
+
+        if replacements > 0:
+            return opening_tag + new_dbtr_content + closing_tag
+
+        return dbtr_match.group(0)
+
+    new_text = DBTR_TAG_PATTERN.sub(dbtr_replacer, xml_text)
     return new_text, modified_count
 
 
-def process_xml_file(file_path, search_text, replacement_text, create_backup):
+def process_xml_file(file_path, replacement_text, create_backup):
     if create_backup:
         backup_path = file_path + ".bak"
         shutil.copy2(file_path, backup_path)
@@ -138,9 +185,8 @@ def process_xml_file(file_path, search_text, replacement_text, create_backup):
     except Exception as e:
         raise Exception("Impossibile leggere il file con encoding '" + encoding + "': " + str(e))
 
-    new_text, modified_count = replace_nm_values_in_text(
+    new_text, modified_count = replace_dbtr_nm_values_in_text(
         xml_text=xml_text,
-        search_text=search_text,
         replacement_text=replacement_text
     )
 
@@ -171,7 +217,6 @@ class XmlNmEditorApp(ctk.CTk):
         self.selected_files = []
         self.config_data = load_config()
 
-        self.search_text_var = tk.StringVar(value=self.config_data["search_text"])
         self.replacement_text_var = tk.StringVar(value=self.config_data["replacement_text"])
         self.backup_var = tk.BooleanVar(value=True)
         self.theme_var = tk.StringVar(value="Sistema")
@@ -182,16 +227,21 @@ class XmlNmEditorApp(ctk.CTk):
         self.replacements_var = tk.StringVar(value="0")
         self.errors_var = tk.StringVar(value="0")
 
+        self.last_confirmed_replacement_text = self.config_data["replacement_text"]
+
         self.build_ui()
         self.refresh_file_list()
         self.apply_selected_path_box_theme()
         self.after(100, self.start_maximized)
 
+        append_activity_log("Applicazione avviata.")
+
     def start_maximized(self):
         try:
             self.state("zoomed")
-        except Exception:
-            pass
+            append_activity_log("Finestra avviata massimizzata.")
+        except Exception as e:
+            append_activity_log("Impossibile massimizzare la finestra: " + str(e))
 
     def build_ui(self):
         self.grid_columnconfigure(0, weight=1)
@@ -278,34 +328,21 @@ class XmlNmEditorApp(ctk.CTk):
         )
         self.config_title.grid(row=0, column=0, sticky="w", padx=16, pady=(14, 6))
 
-        self.search_label = ctk.CTkLabel(
-            self.config_card,
-            text="Testo da cercare dentro il tag <Nm>"
-        )
-        self.search_label.grid(row=1, column=0, sticky="w", padx=16, pady=(8, 4))
-
-        self.search_entry = ctk.CTkEntry(
-            self.config_card,
-            textvariable=self.search_text_var,
-            height=38
-        )
-        self.search_entry.grid(row=2, column=0, sticky="ew", padx=16, pady=(0, 10))
-
         self.replacement_label = ctk.CTkLabel(
             self.config_card,
             text="Testo sostitutivo"
         )
-        self.replacement_label.grid(row=3, column=0, sticky="w", padx=16, pady=(4, 4))
+        self.replacement_label.grid(row=1, column=0, sticky="w", padx=16, pady=(8, 4))
 
         self.replacement_entry = ctk.CTkEntry(
             self.config_card,
             textvariable=self.replacement_text_var,
             height=38
         )
-        self.replacement_entry.grid(row=4, column=0, sticky="ew", padx=16, pady=(0, 12))
+        self.replacement_entry.grid(row=2, column=0, sticky="ew", padx=16, pady=(0, 12))
 
         self.config_buttons_frame = ctk.CTkFrame(self.config_card, fg_color="transparent")
-        self.config_buttons_frame.grid(row=5, column=0, sticky="ew", padx=16, pady=(0, 12))
+        self.config_buttons_frame.grid(row=3, column=0, sticky="ew", padx=16, pady=(0, 12))
         self.config_buttons_frame.grid_columnconfigure((0, 1), weight=1)
 
         self.save_defaults_button = ctk.CTkButton(
@@ -333,7 +370,7 @@ class XmlNmEditorApp(ctk.CTk):
             onvalue=True,
             offvalue=False
         )
-        self.backup_switch.grid(row=6, column=0, sticky="w", padx=16, pady=(0, 14))
+        self.backup_switch.grid(row=4, column=0, sticky="w", padx=16, pady=(0, 14))
 
         self.actions_card = ctk.CTkFrame(self.left_panel, corner_radius=16)
         self.actions_card.grid(row=1, column=0, sticky="ew", padx=16, pady=(0, 10))
@@ -550,8 +587,10 @@ class XmlNmEditorApp(ctk.CTk):
             ctk.set_appearance_mode("system")
 
         self.apply_selected_path_box_theme()
+        append_activity_log("Tema impostato su: " + value)
 
     def log(self, message):
+        append_activity_log(message)
         self.log_text.configure(state="normal")
         self.log_text.insert("end", message + "\n")
         self.log_text.see("end")
@@ -608,27 +647,43 @@ class XmlNmEditorApp(ctk.CTk):
         self.errors_var.set(str(errors))
 
     def save_defaults(self):
-        search_text = self.search_text_var.get().strip()
         replacement_text = self.replacement_text_var.get().strip()
-
-        if not search_text:
-            messagebox.showwarning("Attenzione", "Il testo da cercare non può essere vuoto.")
-            return
 
         if not replacement_text:
             messagebox.showwarning("Attenzione", "Il testo sostitutivo non può essere vuoto.")
+            append_activity_log("Tentativo di salvataggio predefinito bloccato: testo sostitutivo vuoto.")
             return
 
+        current_saved_text = self.config_data.get("replacement_text", DEFAULT_REPLACEMENT_TEXT)
+
+        if replacement_text != current_saved_text:
+            confirm = messagebox.askyesno(
+                "Conferma modifica testo sostitutivo",
+                "Confermi di salvare questo nuovo testo sostitutivo come predefinito?\n\n" + replacement_text
+            )
+
+            append_activity_log(
+                "Richiesta conferma salvataggio nuovo testo sostitutivo predefinito: " + replacement_text
+            )
+
+            if not confirm:
+                append_activity_log("Salvataggio nuovo testo sostitutivo predefinito annullato dall'utente.")
+                return
+
         try:
-            save_config(search_text, replacement_text)
-            messagebox.showinfo("OK", "Valori salvati come predefiniti.")
+            save_config(replacement_text)
+            self.config_data["replacement_text"] = replacement_text
+            self.last_confirmed_replacement_text = replacement_text
+            messagebox.showinfo("OK", "Valore salvato come predefinito.")
         except Exception as e:
+            append_activity_log("Errore durante il salvataggio dei predefiniti: " + str(e))
             messagebox.showerror("Errore", "Errore durante il salvataggio dei predefiniti:\n\n" + str(e))
 
     def reload_defaults(self):
         self.config_data = load_config()
-        self.search_text_var.set(self.config_data["search_text"])
         self.replacement_text_var.set(self.config_data["replacement_text"])
+        self.last_confirmed_replacement_text = self.config_data["replacement_text"]
+        append_activity_log("Predefiniti ricaricati.")
         messagebox.showinfo("OK", "Predefiniti ricaricati.")
 
     def add_files(self):
@@ -638,17 +693,23 @@ class XmlNmEditorApp(ctk.CTk):
         )
 
         if not files:
+            append_activity_log("Selezione file annullata.")
             return
+
+        added = 0
 
         for file_path in files:
             if file_path not in self.selected_files:
                 self.selected_files.append(file_path)
+                added += 1
 
         self.refresh_file_list()
+        append_activity_log("Aggiunti " + str(added) + " file XML manualmente.")
 
     def add_folder(self):
         folder = filedialog.askdirectory(title="Seleziona cartella contenente XML")
         if not folder:
+            append_activity_log("Selezione cartella annullata.")
             return
 
         added = 0
@@ -662,15 +723,18 @@ class XmlNmEditorApp(ctk.CTk):
                         added += 1
 
         self.refresh_file_list()
+        append_activity_log("Cartella analizzata: " + folder + " | File XML aggiunti: " + str(added))
         messagebox.showinfo("Cartella analizzata", "File XML aggiunti: " + str(added))
 
     def remove_selected_files(self):
         selected_indices = list(self.files_listbox.curselection())
 
         if not selected_indices:
+            append_activity_log("Tentativo di rimozione file senza selezione.")
             messagebox.showwarning("Attenzione", "Seleziona almeno un file da rimuovere.")
             return
 
+        removed = len(selected_indices)
         selected_indices.reverse()
 
         for index in selected_indices:
@@ -678,36 +742,53 @@ class XmlNmEditorApp(ctk.CTk):
                 del self.selected_files[index]
 
         self.refresh_file_list()
+        append_activity_log("Rimossi " + str(removed) + " file selezionati dall'elenco.")
 
     def clear_files(self):
+        total = len(self.selected_files)
         self.selected_files = []
         self.refresh_file_list()
+        append_activity_log("Elenco file svuotato. File rimossi dall'elenco: " + str(total))
 
     def process_files(self):
-        search_text = self.search_text_var.get().strip()
         replacement_text = self.replacement_text_var.get().strip()
         create_backup = self.backup_var.get()
 
-        if not search_text:
-            messagebox.showwarning("Attenzione", "Il testo da cercare non può essere vuoto.")
-            return
-
         if not replacement_text:
+            append_activity_log("Elaborazione bloccata: testo sostitutivo vuoto.")
             messagebox.showwarning("Attenzione", "Il testo sostitutivo non può essere vuoto.")
             return
 
         if not self.selected_files:
+            append_activity_log("Elaborazione bloccata: nessun file selezionato.")
             messagebox.showwarning("Attenzione", "Seleziona almeno un file XML.")
             return
+
+        if replacement_text != self.last_confirmed_replacement_text:
+            confirm = messagebox.askyesno(
+                "Conferma modifica testo sostitutivo",
+                "Confermi di utilizzare questo nuovo testo sostitutivo per l'elaborazione?\n\n" + replacement_text
+            )
+
+            append_activity_log(
+                "Richiesta conferma utilizzo nuovo testo sostitutivo per elaborazione: " + replacement_text
+            )
+
+            if not confirm:
+                append_activity_log("Elaborazione annullata dall'utente durante conferma testo sostitutivo.")
+                return
+
+            self.last_confirmed_replacement_text = replacement_text
+            append_activity_log("Nuovo testo sostitutivo confermato per elaborazione.")
 
         self.clear_log()
         self.reset_stats()
 
         self.log("Avvio elaborazione...")
-        self.log("Testo cercato in <Nm>: " + search_text)
         self.log("Testo sostitutivo: " + replacement_text)
         self.log("Backup attivo: " + ("Sì" if create_backup else "No"))
         self.log("Numero file da processare: " + str(len(self.selected_files)))
+        self.log("Log incrementale attività: " + LOG_FILE)
         self.log("")
 
         total_files = 0
@@ -721,7 +802,6 @@ class XmlNmEditorApp(ctk.CTk):
             try:
                 replacements = process_xml_file(
                     file_path=file_path,
-                    search_text=search_text,
                     replacement_text=replacement_text,
                     create_backup=create_backup
                 )
@@ -729,9 +809,9 @@ class XmlNmEditorApp(ctk.CTk):
                 if replacements > 0:
                     modified_files += 1
                     total_replacements += replacements
-                    self.log("[MODIFICATO] " + file_path + " | sostituzioni: " + str(replacements))
+                    self.log("[MODIFICATO] " + file_path + " | tag <Nm> modificati in <Dbtr>: " + str(replacements))
                 else:
-                    self.log("[NESSUNA CORRISPONDENZA] " + file_path)
+                    self.log("[NESSUN <Nm> IN <Dbtr>] " + file_path)
 
             except Exception as e:
                 error_files += 1
