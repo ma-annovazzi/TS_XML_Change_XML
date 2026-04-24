@@ -1,0 +1,90 @@
+[2026-04-21 16:37:15] Configurazione caricata correttamente.
+[2026-04-21 16:37:15] Applicazione avviata.
+[2026-04-21 16:37:15] Finestra avviata massimizzata.
+[2026-04-21 16:38:01] Cartella analizzata: C:/workspaces/GitHub/TS_XML_Change_XML/xml | File XML aggiunti: 3
+[2026-04-21 16:38:25] Richiesta conferma utilizzo nuovo testo sostitutivo per elaborazione: PROVA TEST MOD
+[2026-04-21 16:38:25] Nuovo testo sostitutivo confermato per elaborazione.
+[2026-04-21 16:38:25] Avvio elaborazione...
+[2026-04-21 16:38:25] Testo sostitutivo: PROVA TEST MOD
+[2026-04-21 16:38:25] Backup attivo: Sì
+[2026-04-21 16:38:25] Numero file da processare: 3
+[2026-04-21 16:38:25] Log incrementale attività: C:\workspaces\GitHub\TS_XML_Change_XML\logs\xml_nm_editor_activity.log
+[2026-04-21 16:38:25] 
+[2026-04-21 16:38:25] [MODIFICATO] C:/workspaces/GitHub/TS_XML_Change_XML/xml\SCT_INCASS_ASMARE_52_2026.XML | tag <Nm> modificati in <Dbtr>: 1
+[2026-04-21 16:38:25] [MODIFICATO] C:/workspaces/GitHub/TS_XML_Change_XML/xml\SCT_INCASS_ASMIA_52_2026.XML | tag <Nm> modificati in <Dbtr>: 1
+[2026-04-21 16:38:25] [MODIFICATO] C:/workspaces/GitHub/TS_XML_Change_XML/xml\SCT_INCASS_ASM_69_2026.XML | tag <Nm> modificati in <Dbtr>: 1
+[2026-04-21 16:38:25] 
+[2026-04-21 16:38:25] Elaborazione completata.
+[2026-04-21 16:38:25] File analizzati: 3
+[2026-04-21 16:38:25] File modificati: 3
+[2026-04-21 16:38:25] Sostituzioni totali: 3
+[2026-04-21 16:38:25] File con errore: 0
+[2026-04-21 16:38:53] Richiesta conferma utilizzo nuovo testo sostitutivo per elaborazione: PROVA
+[2026-04-21 16:38:53] Nuovo testo sostitutivo confermato per elaborazione.
+[2026-04-21 16:38:53] Avvio elaborazione...
+[2026-04-21 16:38:53] Testo sostitutivo: PROVA
+[2026-04-21 16:38:53] Backup attivo: Sì
+[2026-04-21 16:38:53] Numero file da processare: 3
+[2026-04-21 16:38:53] Log incrementale attività: C:\workspaces\GitHub\TS_XML_Change_XML\logs\xml_nm_editor_activity.log
+[2026-04-21 16:38:53] 
+[2026-04-21 16:38:53] [MODIFICATO] C:/workspaces/GitHub/TS_XML_Change_XML/xml\SCT_INCASS_ASMARE_52_2026.XML | tag <Nm> modificati in <Dbtr>: 1
+[2026-04-21 16:38:53] [MODIFICATO] C:/workspaces/GitHub/TS_XML_Change_XML/xml\SCT_INCASS_ASMIA_52_2026.XML | tag <Nm> modificati in <Dbtr>: 1
+[2026-04-21 16:38:53] [MODIFICATO] C:/workspaces/GitHub/TS_XML_Change_XML/xml\SCT_INCASS_ASM_69_2026.XML | tag <Nm> modificati in <Dbtr>: 1
+[2026-04-21 16:38:53] 
+[2026-04-21 16:38:53] Elaborazione completata.
+[2026-04-21 16:38:53] File analizzati: 3
+[2026-04-21 16:38:53] File modificati: 3
+[2026-04-21 16:38:53] Sostituzioni totali: 3
+[2026-04-21 16:38:53] File con errore: 0
+[2026-04-21 16:39:48] Richiesta conferma utilizzo nuovo testo sostitutivo per elaborazione: PROVAg
+[2026-04-21 16:39:48] Nuovo testo sostitutivo confermato per elaborazione.
+[2026-04-21 16:39:48] Avvio elaborazione...
+[2026-04-21 16:39:48] Testo sostitutivo: PROVAg
+[2026-04-21 16:39:48] Backup attivo: Sì
+[2026-04-21 16:39:48] Numero file da processare: 3
+[2026-04-21 16:39:48] Log incrementale attività: C:\workspaces\GitHub\TS_XML_Change_XML\logs\xml_nm_editor_activity.log
+[2026-04-21 16:39:48] 
+[2026-04-21 16:39:48] [MODIFICATO] C:/workspaces/GitHub/TS_XML_Change_XML/xml\SCT_INCASS_ASMARE_52_2026.XML | tag <Nm> modificati in <Dbtr>: 1
+[2026-04-21 16:39:48] [MODIFICATO] C:/workspaces/GitHub/TS_XML_Change_XML/xml\SCT_INCASS_ASMIA_52_2026.XML | tag <Nm> modificati in <Dbtr>: 1
+[2026-04-21 16:39:48] [NESSUN <Nm> IN <Dbtr>] C:/workspaces/GitHub/TS_XML_Change_XML/xml\SCT_INCASS_ASM_69_2026.XML
+[2026-04-21 16:39:48] 
+[2026-04-21 16:39:48] Elaborazione completata.
+[2026-04-21 16:39:48] File analizzati: 3
+[2026-04-21 16:39:48] File modificati: 2
+[2026-04-21 16:39:48] Sostituzioni totali: 2
+[2026-04-21 16:39:48] File con errore: 0
+[2026-04-21 16:40:17] Avvio elaborazione...
+[2026-04-21 16:40:17] Testo sostitutivo: PROVAg
+[2026-04-21 16:40:17] Backup attivo: Sì
+[2026-04-21 16:40:17] Numero file da processare: 3
+[2026-04-21 16:40:17] Log incrementale attività: C:\workspaces\GitHub\TS_XML_Change_XML\logs\xml_nm_editor_activity.log
+[2026-04-21 16:40:17] 
+[2026-04-21 16:40:17] [MODIFICATO] C:/workspaces/GitHub/TS_XML_Change_XML/xml\SCT_INCASS_ASMARE_52_2026.XML | tag <Nm> modificati in <Dbtr>: 1
+[2026-04-21 16:40:17] [MODIFICATO] C:/workspaces/GitHub/TS_XML_Change_XML/xml\SCT_INCASS_ASMIA_52_2026.XML | tag <Nm> modificati in <Dbtr>: 1
+[2026-04-21 16:40:17] [NESSUN <Nm> IN <Dbtr>] C:/workspaces/GitHub/TS_XML_Change_XML/xml\SCT_INCASS_ASM_69_2026.XML
+[2026-04-21 16:40:17] 
+[2026-04-21 16:40:17] Elaborazione completata.
+[2026-04-21 16:40:17] File analizzati: 3
+[2026-04-21 16:40:17] File modificati: 2
+[2026-04-21 16:40:17] Sostituzioni totali: 2
+[2026-04-21 16:40:17] File con errore: 0
+[2026-04-21 16:40:44] Avvio elaborazione...
+[2026-04-21 16:40:44] Testo sostitutivo: PROVAg
+[2026-04-21 16:40:44] Backup attivo: Sì
+[2026-04-21 16:40:44] Numero file da processare: 3
+[2026-04-21 16:40:44] Log incrementale attività: C:\workspaces\GitHub\TS_XML_Change_XML\logs\xml_nm_editor_activity.log
+[2026-04-21 16:40:44] 
+[2026-04-21 16:40:44] [NESSUN <Nm> IN <Dbtr>] C:/workspaces/GitHub/TS_XML_Change_XML/xml\SCT_INCASS_ASMARE_52_2026.XML
+[2026-04-21 16:40:44] [MODIFICATO] C:/workspaces/GitHub/TS_XML_Change_XML/xml\SCT_INCASS_ASMIA_52_2026.XML | tag <Nm> modificati in <Dbtr>: 1
+[2026-04-21 16:40:44] [NESSUN <Nm> IN <Dbtr>] C:/workspaces/GitHub/TS_XML_Change_XML/xml\SCT_INCASS_ASM_69_2026.XML
+[2026-04-21 16:40:44] 
+[2026-04-21 16:40:44] Elaborazione completata.
+[2026-04-21 16:40:44] File analizzati: 3
+[2026-04-21 16:40:44] File modificati: 1
+[2026-04-21 16:40:44] Sostituzioni totali: 1
+[2026-04-21 16:40:44] File con errore: 0
+[2026-04-21 17:01:09] Configurazione caricata correttamente.
+[2026-04-21 17:01:09] Applicazione avviata.
+[2026-04-21 17:01:09] Finestra avviata massimizzata.
+[2026-04-21 17:01:35] Richiesta conferma salvataggio nuovo testo sostitutivo predefinito: AZIENDA SERVIZI MORTARA SPA
+[2026-04-21 17:01:35] Configurazione salvata. Nuovo testo sostitutivo predefinito: AZIENDA SERVIZI MORTARA SPA
